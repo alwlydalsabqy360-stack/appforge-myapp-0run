@@ -33,7 +33,7 @@ jobs:
           cp app_permissions.json /tmp/af_backup/app_permissions.json 2>/dev/null || true
           PKG_NAME=$(python3 -c '
           import os, re
-          pkg = "myapp"
+          pkg = "nutrigreen_flutter_apk_project"
           if os.path.exists("pubspec.yaml"):
               with open("pubspec.yaml", "r", encoding="utf-8", errors="ignore") as f:
                   for line in f:
@@ -44,8 +44,8 @@ jobs:
                               pkg = cand
                           break
           print(pkg)
-          ' 2>/dev/null || echo "myapp")
-          if [ -z "$PKG_NAME" ]; then PKG_NAME="myapp"; fi
+          ' 2>/dev/null || echo "nutrigreen_flutter_apk_project")
+          if [ -z "$PKG_NAME" ]; then PKG_NAME="nutrigreen_flutter_apk_project"; fi
           export PKG_NAME
           rm -rf android test ios web linux macos windows pubspec.yaml pubspec.lock
           if [ ! -f android/gradlew ]; then
@@ -66,7 +66,7 @@ jobs:
           fi
           python3 -c '
           import glob, json, os, re
-          pkg = os.environ.get("PKG_NAME", "myapp")
+          pkg = os.environ.get("PKG_NAME", "nutrigreen_flutter_apk_project")
           if os.path.exists("pubspec.yaml"):
               with open("pubspec.yaml", "r", encoding="utf-8", errors="ignore") as f:
                   pub = f.read()
@@ -166,7 +166,7 @@ jobs:
             @override
             Widget build(BuildContext context) {
               return MaterialApp(
-                title: 'تطبيق منبه',
+                title: 'NutriGreen_Flutter_APK_Project',
                 debugShowCheckedModeBanner: false,
                 theme: ThemeData(
                   useMaterial3: true,
@@ -203,7 +203,7 @@ jobs:
                 child: Scaffold(
                   appBar: AppBar(
                     backgroundColor: const Color(0xFF09090D),
-                    title: const Text('تطبيق منبه', style: TextStyle(fontWeight: FontWeight.bold)),
+                    title: const Text('NutriGreen_Flutter_APK_Project', style: TextStyle(fontWeight: FontWeight.bold)),
                   ),
                   body: ListView.builder(
                     padding: const EdgeInsets.all(16),
@@ -242,6 +242,6 @@ jobs:
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: myapp-debug-apk-v1.0.0
+          name: nutrigreen_flutter_apk_project-debug-apk-v1.0.0
           path: build/app/outputs/flutter-apk/app-debug.apk
           if-no-files-found: error
