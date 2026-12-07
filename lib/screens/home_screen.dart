@@ -56,7 +56,7 @@ class HomeScreen extends StatelessWidget {
                 border: Border.all(color: AppColors.mintBorder),
                 boxShadow: [
                   BoxShadow(
-                    color: AppColors.primaryGreen.withValues(alpha: 0.06),
+                    color: AppColors.primaryGreen.withOpacity(0.06),
                     blurRadius: 20,
                     offset: const Offset(0, 8),
                   ),
