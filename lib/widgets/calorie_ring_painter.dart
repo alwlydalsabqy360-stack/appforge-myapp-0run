@@ -72,7 +72,7 @@ class WeeklyChartPainter extends CustomPainter {
 
     final maxVal = math.max(
       targetValue * 1.15,
-      values.fold<double>(100, (a, b) => math.max(a, b)),
+      values.fold<double>(100.0, (a, b) => math.max(a, b)),
     );
 
     const bottomPad = 26.0;
