@@ -239,8 +239,7 @@ class _CameraScanScreenState extends State<CameraScanScreen> {
                                       color: AppColors.deepEmerald,
                                       child: const Center(
                                         child: Text(
-                                          'الكاميرا قيد التهيئة أو غير متاحة
-يمكنك اختيار صورة من المعرض',
+                                          'الكاميرا قيد التهيئة أو غير متاحة\nيمكنك اختيار صورة من المعرض',
                                           textAlign: TextAlign.center,
                                           style: TextStyle(color: Colors.white),
                                         ),
@@ -254,8 +253,7 @@ class _CameraScanScreenState extends State<CameraScanScreen> {
                                       decoration: BoxDecoration(
                                         borderRadius: BorderRadius.circular(24),
                                         border: Border.all(
-                                          color: Colors.white
-                                              .withValues(alpha: 0.85),
+                                          color: Colors.white.withOpacity(0.85),
                                           width: 2.2,
                                         ),
                                       ),
