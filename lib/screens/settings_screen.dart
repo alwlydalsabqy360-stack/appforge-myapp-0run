@@ -177,7 +177,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ),
                   const SizedBox(height: 14),
                   DropdownButtonFormField<double>(
-                    initialValue: _activityFactor,
+                    value: _activityFactor,
                     decoration: const InputDecoration(labelText: 'مستوى النشاط'),
                     items: const [
                       DropdownMenuItem(value: 1.2, child: Text('خامل (مكتبي)')),
