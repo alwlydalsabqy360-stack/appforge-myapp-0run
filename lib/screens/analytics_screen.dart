@@ -19,11 +19,11 @@ class AnalyticsScreen extends StatelessWidget {
     final dailyCals = days.map((d) {
       return controller
           .mealsForDate(d)
-          .fold<double>(0, (s, m) => s + m.calories);
+          .fold<double>(0.0, (s, m) => s + m.calories);
     }).toList();
 
     final dailyFats = days.map((d) {
-      return controller.mealsForDate(d).fold<double>(0, (s, m) => s + m.fat);
+      return controller.mealsForDate(d).fold<double>(0.0, (s, m) => s + m.fat);
     }).toList();
 
     const weekDayShort = ['ن', 'ث', 'ر', 'خ', 'ج', 'س', 'ح'];
