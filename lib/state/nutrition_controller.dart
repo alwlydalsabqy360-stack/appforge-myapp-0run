@@ -42,16 +42,16 @@ class NutritionController extends ChangeNotifier {
   List<LoggedMeal> get todayMeals => mealsForDate(DateTime.now());
 
   double get todayCalories =>
-      todayMeals.fold(0, (sum, m) => sum + m.calories);
+      todayMeals.fold(0.0, (sum, m) => sum + m.calories);
 
-  double get todayFat => todayMeals.fold(0, (sum, m) => sum + m.fat);
+  double get todayFat => todayMeals.fold(0.0, (sum, m) => sum + m.fat);
 
   double get todaySaturatedFat =>
-      todayMeals.fold(0, (sum, m) => sum + m.saturatedFat);
+      todayMeals.fold(0.0, (sum, m) => sum + m.saturatedFat);
 
-  double get todayProtein => todayMeals.fold(0, (sum, m) => sum + m.protein);
+  double get todayProtein => todayMeals.fold(0.0, (sum, m) => sum + m.protein);
 
-  double get todayCarbs => todayMeals.fold(0, (sum, m) => sum + m.carbs);
+  double get todayCarbs => todayMeals.fold(0.0, (sum, m) => sum + m.carbs);
 
   Future<void> addMeal({
     required FoodItem food,
