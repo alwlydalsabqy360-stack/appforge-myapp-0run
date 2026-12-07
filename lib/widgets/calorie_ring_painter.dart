@@ -84,7 +84,7 @@ class WeeklyChartPainter extends CustomPainter {
     // خط الهدف اليومي
     final targetY = topPad + chartHeight * (1 - (targetValue / maxVal).clamp(0, 1));
     final dashedPaint = Paint()
-      ..color = AppColors.softMint.withValues(alpha: 0.7)
+      ..color = AppColors.softMint.withOpacity(0.7)
       ..strokeWidth = 1.4;
     for (double x = 0; x < size.width; x += 8) {
       canvas.drawLine(Offset(x, targetY), Offset(x + 4, targetY), dashedPaint);
