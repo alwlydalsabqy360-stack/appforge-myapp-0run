@@ -1,16 +1,15 @@
 {
-  "packageName": "com.appforge.app",
+  "packageName": "com.appforge.nutrigreenflutterapkproject",
   "permissions": [
     "android.permission.INTERNET",
     "android.permission.VIBRATE",
     "android.permission.POST_NOTIFICATIONS",
-    "android.permission.SCHEDULE_EXACT_ALARM",
+    "android.permission.READ_MEDIA_IMAGES",
+    "android.permission.READ_EXTERNAL_STORAGE",
     "android.permission.CAMERA",
-    "android.permission.RECORD_AUDIO",
-    "android.permission.ACCESS_FINE_LOCATION",
-    "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.BLUETOOTH_CONNECT",
-    "android.permission.USE_BIOMETRIC"
+    "android.permission.BLUETOOTH_SCAN",
+    "android.permission.CALL_PHONE"
   ],
-  "androidManifestPreview": "<uses-permission android:name=\"android.permission.INTERNET\" />\n<uses-permission android:name=\"android.permission.VIBRATE\" />\n<uses-permission android:name=\"android.permission.POST_NOTIFICATIONS\" />\n<uses-permission android:name=\"android.permission.SCHEDULE_EXACT_ALARM\" />\n<uses-permission android:name=\"android.permission.CAMERA\" />\n<uses-permission android:name=\"android.permission.RECORD_AUDIO\" />\n<uses-permission android:name=\"android.permission.ACCESS_FINE_LOCATION\" />\n<uses-permission android:name=\"android.permission.ACCESS_COARSE_LOCATION\" />\n<uses-permission android:name=\"android.permission.BLUETOOTH_CONNECT\" />\n<uses-permission android:name=\"android.permission.USE_BIOMETRIC\" />"
+  "androidManifestPreview": "<uses-permission android:name=\"android.permission.INTERNET\" \/>\n<uses-permission android:name=\"android.permission.VIBRATE\" \/>\n<uses-permission android:name=\"android.permission.POST_NOTIFICATIONS\" \/>\n<uses-permission android:name=\"android.permission.READ_MEDIA_IMAGES\" \/>\n<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\" \/>\n<uses-permission android:name=\"android.permission.CAMERA\" \/>\n<uses-permission android:name=\"android.permission.BLUETOOTH_CONNECT\" \/>\n<uses-permission android:name=\"android.permission.BLUETOOTH_SCAN\" \/>\n<uses-permission android:name=\"android.permission.CALL_PHONE\" \/>"
 }
